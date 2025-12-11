@@ -1,0 +1,14 @@
+C:\Users\kodal\desktop\c#ödev\obj\Debug\net10.0\c#ödev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kodal\desktop\c#ödev\obj\Debug\net10.0\c#ödev.AssemblyInfoInputs.cache
+C:\Users\kodal\desktop\c#ödev\obj\Debug\net10.0\c#ödev.AssemblyInfo.cs
+C:\Users\kodal\desktop\c#ödev\obj\Debug\net10.0\c#ödev.csproj.CoreCompileInputs.cache
+C:\Users\kodal\Desktop\c#ödev\bin\Debug\net10.0\c#ödev.exe
+C:\Users\kodal\Desktop\c#ödev\bin\Debug\net10.0\c#ödev.deps.json
+C:\Users\kodal\Desktop\c#ödev\bin\Debug\net10.0\c#ödev.runtimeconfig.json
+C:\Users\kodal\Desktop\c#ödev\bin\Debug\net10.0\c#ödev.dll
+C:\Users\kodal\Desktop\c#ödev\bin\Debug\net10.0\c#ödev.pdb
+C:\Users\kodal\Desktop\c#ödev\obj\Debug\net10.0\c#ödev.dll
+C:\Users\kodal\Desktop\c#ödev\obj\Debug\net10.0\refint\c#ödev.dll
+C:\Users\kodal\Desktop\c#ödev\obj\Debug\net10.0\c#ödev.pdb
+C:\Users\kodal\Desktop\c#ödev\obj\Debug\net10.0\c#ödev.genruntimeconfig.cache
+C:\Users\kodal\Desktop\c#ödev\obj\Debug\net10.0\ref\c#ödev.dll
